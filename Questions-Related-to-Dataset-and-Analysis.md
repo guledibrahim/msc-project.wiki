@@ -7,7 +7,7 @@
 * Do you have any preconceived patterns that may appear before creating the visualisations?
 
 
-##Dataset 
+## Dataset 
 * Why did you specifically choose these variables to collect?
 * Are any of the variables more important than others? 
 * Could you explain what lower 95% uncertainty interval means?
