@@ -1,7 +1,7 @@
 * ## Parallel Coordinates
 high-dimensional visualisation techniques is parallel coordinates which can be used to display datasets with more than three variables. The parallel coordinates present each variable as a parallel axis and there is a polyline connecting each parallel axis representing a dimensional point within a range (upper and lower boundaries). The benefits of parallel coordinates is that it can represent multiple variables with different values for example for one parallel axis could contain letters and the next decimal values.  One of the drawbacks of parallel coordinates is identifying patterns because there are usually multiple polylines which can look cluttered, although developing an interactive parallel coordinates visualisation with filtering feature can enable the investigator to discover new patterns and perform analysis much easier. 
 
-figure 1. parallel coordinates visualisation technique
+_figure 1. parallel coordinates visualisation technique_
 ![](https://homes.cs.washington.edu/~jheer/files/zoo/parallel.png)
 
 figure 1 shows an example of parallel coordinates visulisation technique. The parallel coordinates visualisation shows the dataset variables of an individual car. the visualisation shows five parallel axis: number of cylinders, displacement, the weight of the car, horsepower, acceleration, miles per gallon, the year the car was developed. the parallel axis also shows a range representing an upper and lower boundary, for example, the number of cylinders each individual car can contain is from three to eight. Between each parallel axis is connected by a polyline.  
