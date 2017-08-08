@@ -11,3 +11,9 @@ Matrix scatterplot is another high-dimensional visualisation technique. A tradit
 
 _figure 2. matrix scatterplot_
 ![](http://i.imgur.com/kyzRz3O.png)
+
+##Height Map
+
+_figure 3. height map_
+![](blob:http://imgur.com/33754753-04a6-4de1-b3d7-69666e3e812a)
+
