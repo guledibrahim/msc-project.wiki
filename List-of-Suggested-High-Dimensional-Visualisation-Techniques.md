@@ -6,6 +6,8 @@ _figure 1. parallel coordinates visualisation technique_
 
 figure 1 shows an example of parallel coordinates visulisation technique. The parallel coordinates visualisation shows the dataset variables of an individual car. the visualisation shows five parallel axis: number of cylinders, displacement, the weight of the car, horsepower, acceleration, miles per gallon, the year the car was developed. the parallel axis also shows a range representing an upper and lower boundary, for example, the number of cylinders each individual car can contain is from three to eight. Between each parallel axis is connected by a polyline.  
 
+[Parallel Coordinates Demo](https://syntagmatic.github.io/parallel-coordinates/)
+
 ## Matrix Scatterplot 
 Matrix scatterplot is another high-dimensional visualisation technique. A traditional scatterplot is useful for exploratory data analysis which is a statistic term used when looking at a dataset in order to test or prove a hypothesis. Scatterplots are useful when looking for causal relationships between in which one variable is affecting the other. With matrix scatterplot shows multiple scatterplot visualisation next to each other and enables  the user to compare a huge array of information in one single visualisation. The benefits of matrix scatterplot is the ability to see all combinations of variables.
 
