@@ -26,6 +26,8 @@ _figure 4. table map_
 
 _figure 5. survey plots_
 
+![](http://i.imgur.com/FpHciWE.png)
+
 ## Multi-Dimensional Scaling and Sammon Plots 
 
 _figure 6. 2D and 3D Sammon plots_ 
