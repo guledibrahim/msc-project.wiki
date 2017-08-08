@@ -8,3 +8,6 @@ figure 1 shows an example of parallel coordinates visulisation technique. The pa
 
 ## Matrix Scatterplot 
 Matrix scatterplot is another high-dimensional visualisation technique. A traditional scatterplot is useful for exploratory data analysis which is a statistic term used when looking at a dataset in order to test or prove a hypothesis. Scatterplots are useful when looking for causal relationships between in which one variable is affecting the other. With matrix scatterplot shows multiple scatterplot visualisation next to each other and enables  the user to compare a huge array of information in one single visualisation. The benefits of matrix scatterplot is the ability to see all combinations of variables.
+
+_figure 2. matrix scatterplot_
+![](blob:http://imgur.com/2a1adfa2-4b04-496a-8a61-f476c1dfd0f2)
