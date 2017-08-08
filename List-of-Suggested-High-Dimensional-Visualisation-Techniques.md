@@ -39,3 +39,9 @@ _figure 6. 2D and 3D Sammon plots_
 _figure 7. polar charts_
 
 ![](http://i.imgur.com/6ZJla0Q.png)
+
+## RadViz 
+
+_figure 8. RadViz_
+
+![](http://i.imgur.com/Ouq5Zr1.png)
