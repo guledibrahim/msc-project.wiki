@@ -1,4 +1,4 @@
-* ## Parallel Coordinates
+## Parallel Coordinates
 high-dimensional visualisation techniques is parallel coordinates which can be used to display datasets with more than three variables. The parallel coordinates present each variable as a parallel axis and there is a polyline connecting each parallel axis representing a dimensional point within a range (upper and lower boundaries). The benefits of parallel coordinates is that it can represent multiple variables with different values for example for one parallel axis could contain letters and the next decimal values.  One of the drawbacks of parallel coordinates is identifying patterns because there are usually multiple polylines which can look cluttered, although developing an interactive parallel coordinates visualisation with filtering feature can enable the investigator to discover new patterns and perform analysis much easier. 
 
 _figure 1. parallel coordinates visualisation technique_
@@ -12,9 +12,14 @@ Matrix scatterplot is another high-dimensional visualisation technique. A tradit
 _figure 2. matrix scatterplot_
 ![](http://i.imgur.com/kyzRz3O.png)
 
-##Height Map
+## Height Map
 
 _figure 3. height map_
 ![](http://i.imgur.com/la4M5Ox.png)
+
+## Table Lens
+
+_figure 4. table map_
+![](http://i.imgur.com/n4HXnju.png)
 
 
