@@ -14,10 +14,13 @@ Matrix scatterplot is another high-dimensional visualisation technique. A tradit
 _figure 2. matrix scatterplot_
 ![](http://i.imgur.com/kyzRz3O.png)
 
+[Matrix Scatterplot Demo](https://bl.ocks.org/mbostock/4063663)
+
 ## Height Map
 
 _figure 3. height map_
 ![](http://i.imgur.com/la4M5Ox.png)
+
 
 ## Table Lens
 
