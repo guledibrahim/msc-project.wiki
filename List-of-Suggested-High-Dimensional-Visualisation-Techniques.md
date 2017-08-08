@@ -22,4 +22,18 @@ _figure 3. height map_
 _figure 4. table map_
 ![](http://i.imgur.com/n4HXnju.png)
 
+## Survey Plots 
 
+_figure 5. survey plots_
+
+## Multi-Dimensional Scaling and Sammon Plots 
+
+_figure 6. 2D and 3D Sammon plots_ 
+
+![](http://i.imgur.com/u7xdbQU.png)
+
+## Polar Charts 
+
+_figure 7. polar charts_
+
+![](http://i.imgur.com/6ZJla0Q.png)
