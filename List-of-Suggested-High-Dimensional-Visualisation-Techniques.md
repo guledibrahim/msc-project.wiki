@@ -15,5 +15,5 @@ _figure 2. matrix scatterplot_
 ##Height Map
 
 _figure 3. height map_
-![](blob:http://imgur.com/33754753-04a6-4de1-b3d7-69666e3e812a)
+![](http://imgur.com/33754753-04a6-4de1-b3d7-69666e3e812a)
 
