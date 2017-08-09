@@ -16,7 +16,7 @@ _figure 2. matrix scatterplot_
 
 [Matrix Scatterplot Demo](https://bl.ocks.org/mbostock/4063663)
 
-## Height Map
+## Height Map *
 
 _figure 3. height map_
 ![](http://i.imgur.com/la4M5Ox.png)
@@ -45,7 +45,7 @@ _figure 7. polar charts_
 
 ![](http://i.imgur.com/6ZJla0Q.png)
 
-## RadViz 
+## RadViz *
 
 _figure 8. RadViz_
 
