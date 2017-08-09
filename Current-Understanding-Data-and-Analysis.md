@@ -11,10 +11,16 @@ The previous meeting the investigator explained about the current problems faced
 ## Diabetes Data
 The diabetes data contains multiple variables: Name of the country, ISO code for each country & territory, sex (gender) and year is self-explanatory, Prevalence refers to the proportional number of the population that is affected by a particular disease, lower 95% uncertainty interval and upper 95% uncertainty interval is still unclear to me and needs further explanation. 
 
+- prevalence of diabetes
+
 ##  BMI (Body Mass Index) Data
 The BMI data is similar to the diabetes data in which it contains the country, ISO country code, sex and year. The data includes: BMI mean which shows the average BMI for each year, the prevalence of the population that are overweight, underweight and obese, lower and upper 95% uncertainty is still needed to be explained. 
 
+- prevalence of obesity
+
 ## Blood Pressure Data
-Blood pressure data incorporates a number of data variables: the first being mean systolic blood pressure for each country during a particular year, mean diastolic blood pressure, prevalence of rised blood pressure and lower and upper 95% interval uncertainty.          
+Blood pressure data incorporates a number of data variables: the first being mean systolic blood pressure for each country during a particular year, mean diastolic blood pressure, prevalence of rised blood pressure and lower and upper 95% interval uncertainty.  
+
+- prevalence of raised blood pressure.        
 
  
