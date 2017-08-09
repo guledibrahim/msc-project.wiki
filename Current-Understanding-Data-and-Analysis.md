@@ -28,3 +28,5 @@ Blood pressure data incorporates a number of data variables: the first being mea
 - How to show the three prevalences (diabetes, obesity, raised blood pressure) together at the same time. 
   - Metrics + time + gender + country (maybe + 'age group' as well).
   - Clusters or correlations.
+
+- Current visualisation of multiple prevalence: https://github.com/guledibrahim/msc-project/blob/master/Figure%203A%20alternative.pdf
