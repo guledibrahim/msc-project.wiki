@@ -26,4 +26,4 @@ Blood pressure data incorporates a number of data variables: the first being mea
 # Analysis goals
 
 - How to show the three prevalences (diabetes, obesity, raised blood pressure) together at the same time. 
-  - Metrics + time + gender.
+  - Metrics + time + gender + country.
