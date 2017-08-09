@@ -1,5 +1,7 @@
 Existing data visualisation: http://www.ncdrisc.org/data-visualisations.html
 
+An example of circular visualisation of global temperature: https://www.facebook.com/UNEP/videos/10155688251685712/
+
 ## Parallel Coordinates
 high-dimensional visualisation techniques is parallel coordinates which can be used to display datasets with more than three variables. The parallel coordinates present each variable as a parallel axis and there is a polyline connecting each parallel axis representing a dimensional point within a range (upper and lower boundaries). The benefits of parallel coordinates is that it can represent multiple variables with different values for example for one parallel axis could contain letters and the next decimal values.  One of the drawbacks of parallel coordinates is identifying patterns because there are usually multiple polylines which can look cluttered, although developing an interactive parallel coordinates visualisation with filtering feature can enable the investigator to discover new patterns and perform analysis much easier. 
 
