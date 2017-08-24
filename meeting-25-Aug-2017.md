@@ -10,3 +10,5 @@ The fisheye distortion interaction is OK, but it distorts the straight line. May
 
 Pattern: clusters, lines, outliers.
 
+Maybe remove the grey lines to the anchor points.
+
