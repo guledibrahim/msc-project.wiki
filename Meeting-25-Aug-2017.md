@@ -1,10 +1,12 @@
-# Interesting patterns: clusters, lines, outliers.
+# Interesting patterns: 
+
+Clusters, lines, outliers.
 
 # To do
 
 1. Move the code to this repository
 
-1. Maybe remove the grey lines to the anchor points.
+1. Remove the grey lines to the anchor points.
 
 1. Interactive filtering:
    - Treat male and female separately: have the option to select one or both.
