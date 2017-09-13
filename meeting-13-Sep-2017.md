@@ -1,5 +1,7 @@
 To do
 
-- change the colour of 'Caribbean' to purple
+- change the colour of 'Caribbean' to purple.
 
-- move all the filters to the top and arrange horizontally
+- move all the filters to the top and arrange horizontally.
+
+- move css code to a .css file and javascript code to .js file.
