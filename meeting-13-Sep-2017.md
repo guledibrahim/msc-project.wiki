@@ -12,19 +12,29 @@ To do
 
 For each of the country in the filtered 'dataset', create three lines for BP, O, and DB each. 
 ```js
-for each of yearCheckedB {
+for each of the countries {
    draw a line for BP;
    draw a line for O;
    draw a line for DB;
 }
 ```
 
-To draw a line
+To draw the three lines for a country
 ```js
-filter the data so it only has the values of one of the metrics for one country (the 'd' below);
+filter the data so it only has the values of that country (the 'd' below);
 var line = d3.svg.line()
     .interpolate("cardinal")
     .x(function(d) { return x(d.year); })
-    .y(function(d) { return y(d.value); });
+    .y(function(d) { return y(d.BPvalue); });
+
+var line = d3.svg.line()
+    .interpolate("cardinal")
+    .x(function(d) { return x(d.year); })
+    .y(function(d) { return y(d.Ovalue); });
+
+var line = d3.svg.line()
+    .interpolate("cardinal")
+    .x(function(d) { return x(d.year); })
+    .y(function(d) { return y(d.DBvalue); });
 
 ```
