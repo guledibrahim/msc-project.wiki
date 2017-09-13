@@ -5,3 +5,5 @@ To do
 - move all the filters to the top and arrange horizontally.
 
 - move css code to a .css file and javascript code to .js file.
+
+- change the width of the svg element to percentage (not fixed number of pixels).
