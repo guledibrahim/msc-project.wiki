@@ -8,4 +8,4 @@ To do
 
 - change the width of the svg element to percentage (not fixed number of pixels).
 
-- link the line chart data selection with that of the radviz.
+- link the line chart data selection with that of the radviz, i.e., no separate filter selection for line chart.
